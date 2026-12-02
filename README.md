@@ -1,6 +1,6 @@
 # HR Attrition Analytics
 
-A portfolio project built around three practical analytics skills: **SQL · Python · Power BI**.
+An analytics project built around three practical skills: **SQL · Python · Power BI**.
 
 ![One-page attrition dashboard](dashboard_preview.png)
 
